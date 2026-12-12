@@ -894,7 +894,7 @@
                 });
                 if (chosen.some(r => r.code === OTHER)) push('info', 'Another approved course', 'Transfer and prior coursework must be evaluated by the MPA Advisor or MPA Director (§15).');
             }
-            push('info', 'POSC 521 comes last, by permit', 'Take it in your final semester, after every other core course; the comprehensive exam is part of it. Enrollment is permit-only, so meet with the MPA Advisor first.');
+            push('info', 'POSC 521 comes last, by permit', 'Take it in your final semester, after every other core course; the comprehensive exam is part of it. Enrollment is permit-only, so meet with the MPA Advisor first. Beginning in spring 2027, a student who doesn’t pass the exam enrolls in GRAD 700 the next fall or spring semester and retakes it with that semester’s POSC 521 students (§12).');
 
             return `
                 <aside class="pl-summary" aria-labelledby="pl-sum-h">
