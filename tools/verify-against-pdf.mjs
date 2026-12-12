@@ -101,7 +101,7 @@ function sameSet(label, fromPdf, fromData, addedHere = []) {
 // §9 Public Administration Core
 const core = bulletsBetween('Public Administration Core', 'And at least one of the following');
 sameSet('PA core', core.codes, DATA.paCore);
-const breadth = bulletsBetween('And at least one of the following', 'All core courses must be completed');
+const breadth = bulletsBetween('And at least one of the following', 'All other core courses must be completed');
 sameSet('PA core breadth (at least one of)', breadth.codes, DATA.breadth);
 
 // §10 Internship
